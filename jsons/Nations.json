@@ -1,14 +1,50 @@
 [
   {
-    "name": "Chongqing",
-    "leaderName": "zicai",
-    "adjective": ["Chongqing"],
+    "name": "Scavengers",
+    "leaderName": "Scavenger Boss",
+    "adjective": ["Scavenger"],
+    "startBias": ["Forest"],
+    "preferredVictoryType": "Neutral",
+    "innerColor": [90, 80, 60],
+    "outerColor": [200, 190, 160],
+    "uniqueName": "拾荒者",
+    "uniques": ["When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [67]% chance>", "[-25]% maintenance costs <for [Land] units>"],
+    "cities": ["Beicun", "Nancun", "Feijiuchang", "Feijiupengwu", "FamuChang", "Tingchechang", "Guanjingtai", "Tongxinzhan"]
+  },
+  {
+    "name": "White Wolf",
+    "leaderName": "Wolf Commander",
+    "adjective": ["White Wolf"],
     "startBias": ["Hills"],
-    "preferredVictoryType": "Cultural",
+    "preferredVictoryType": "Domination",
+    "innerColor": [240, 240, 240],
+    "outerColor": [60, 60, 70],
+    "uniqueName": "白狼联队",
+    "uniques": ["Great General provides double combat bonus", "[Great General] is earned [50]% faster"],
+    "cities": ["BailangYingdi", "Jianchazhan", "Liaowangta", "Shuitaba", "Shuita", "GongjiaoZongzhan", "BeishanJiudian", "SuidaoGonglu"]
+  },
+  {
+    "name": "Blackgold",
+    "leaderName": "Blackgold Director",
+    "adjective": ["Blackgold"],
+    "startBias": ["Coast"],
+    "preferredVictoryType": "Diplomatic",
+    "innerColor": [20, 20, 20],
+    "outerColor": [212, 175, 55],
+    "uniqueName": "黑金国际",
+    "uniques": ["[+1 Gold] from each Trade Route", "[+100]% [Oil] resource production"],
+    "cities": ["HeijinZongbu", "WushuiChulichang", "Tongxinzhan", "Shuitaba", "BeishanJiudian", "Guanjingtai", "Jianchazhan", "Tingchechang"]
+  },
+  {
+    "name": "Operators",
+    "leaderName": "zicai",
+    "adjective": ["Operator"],
+    "startBias": ["Hills"],
+    "preferredVictoryType": "Domination",
     "innerColor": [24, 92, 140],
     "outerColor": [120, 210, 190],
-    "uniqueName": "Mountain City",
-    "uniques": ["[+1 Production] from [Hill] tiles [in all cities]"],
-    "cities": ["Chongqing", "Yuzhong", "Jiangbei", "Nanan", "Shapingba", "Jiulongpo", "Dadukou", "Beibei", "Yubei", "Banan", "Liangjiang", "Hechuan", "Jiangjin", "Yongchuan", "Fuling", "Wanzhou", "Qianjiang", "Changshou", "Bishan", "Tongliang"]
+    "uniqueName": "特遣队员",
+    "uniques": ["[+1] Sight <for [{Military} {Land}] units>", "Units ignore terrain costs when moving into any tile with Hills"],
+    "cities": ["TeqianJidi", "CheliDian", "Beicun", "Nancun", "Feijiuchang", "Liaowangta", "Guanjingtai", "Shuita"]
   }
 ]
