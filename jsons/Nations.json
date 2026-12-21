@@ -3,9 +3,9 @@
     "name": "Chongqing",
     "leaderName": "zicai",
     "startBias": [
-      "Hill"
+      "Hills"
     ],
-    "preferredVictoryType": "Neutral",
+    "preferredVictoryType": "Cultural",
     "innerColor": [
       24,
       92,
@@ -17,7 +17,6 @@
       190
     ],
     "uniqueName": "Mountain City",
-    "uniqueText": "Starter sample civ - edit uniques in Nations.json to taste.",
     "uniques": [],
     "cities": [
       "Chongqing",
@@ -40,6 +39,9 @@
       "Changshou",
       "Bishan",
       "Tongliang"
+    ],
+    "adjective": [
+      "Chongqing"
     ]
   }
 ]
