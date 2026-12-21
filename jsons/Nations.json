@@ -4,7 +4,7 @@
     "leaderName": "Scavenger Boss",
     "adjective": ["Scavenger"],
     "startBias": ["Forest"],
-    "preferredVictoryType": "Neutral",
+    "preferredVictoryType": "Cultural",
     "innerColor": [90, 80, 60],
     "outerColor": [200, 190, 160],
     "uniqueName": "拾荒者",
