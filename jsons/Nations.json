@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Chongqing",
+    "leaderName": "zicai",
+    "adjective": ["Chongqing"],
+    "startBias": ["Hills"],
+    "preferredVictoryType": "Cultural",
+    "innerColor": [24, 92, 140],
+    "outerColor": [120, 210, 190],
+    "uniqueName": "Mountain City",
+    "uniques": ["[+1 Production] from [Hill] tiles [in all cities]"],
+    "cities": ["Chongqing", "Yuzhong", "Jiangbei", "Nanan", "Shapingba", "Jiulongpo", "Dadukou", "Beibei", "Yubei", "Banan", "Liangjiang", "Hechuan", "Jiangjin", "Yongchuan", "Fuling", "Wanzhou", "Qianjiang", "Changshou", "Bishan", "Tongliang"]
+  }
+]
